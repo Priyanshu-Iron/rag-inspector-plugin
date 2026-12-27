@@ -1,0 +1,4 @@
+{"id":"returns","relevant":["policy"],"retrieved":[{"id":"policy","text":"Returns are accepted within 30 days."},{"id":"faq","text":"Keep the receipt."}],"answer":"The return window is 30 days.","citations":["policy"]}
+{"id":"shipping","relevant":["express","standard"],"retrieved":[{"id":"fees","text":"Delivery fees vary by region."},{"id":"standard","text":"Standard delivery takes 5 days."},{"id":"express","text":"Express delivery takes 2 days."}],"answer":"Standard delivery takes 3 days.","citations":["express"]}
+{"id":"support","relevant":["hours"],"retrieved":[{"id":"contact","text":"Contact support by email."},{"id":"mirror","text":"Contact support by email."}],"answer":"Email support.","citations":["contact"]}
+{"id":"refunds","retrieved":[],"answer":"I couldn't find a refund policy."}

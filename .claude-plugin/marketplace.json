@@ -1,0 +1,12 @@
+{
+  "name": "priyanshu-iron-rag-inspector",
+  "description": "Local retrieval and citation evaluation for Claude Code.",
+  "owner": { "name": "Priyanshu Kumar Singh" },
+  "plugins": [
+    {
+      "name": "rag-inspector",
+      "source": "./",
+      "description": "Inspect retrieval quality and citations in local RAG traces."
+    }
+  ]
+}

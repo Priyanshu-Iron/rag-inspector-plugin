@@ -1,0 +1,11 @@
+{
+  "name": "rag-inspector",
+  "displayName": "RAG Inspector",
+  "version": "0.2.0",
+  "description": "Evaluate ranked retrieval from local JSONL traces. Find missed evidence, repeated chunks, citation gaps and numbers absent from retrieved text.",
+  "homepage": "https://github.com/Priyanshu-Iron/rag-inspector-plugin#readme",
+  "repository": "https://github.com/Priyanshu-Iron/rag-inspector-plugin",
+  "author": {"name": "Priyanshu Kumar Singh"},
+  "license": "MIT",
+  "keywords": ["rag", "retrieval", "evaluation", "citations"]
+}
